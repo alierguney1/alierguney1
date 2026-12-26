@@ -38,14 +38,10 @@ I'm a **Planning Analyst / Analytics Engineer at Turkish Airlines** and an Indus
 
 | Project | What it is |
 | --- | --- |
-| [sched-and-slot](https://github.com/alierguney1/sched-and-slot) | Independent, self-hosted airline slot coordination & schedule management — IATA SSIM Ch. 6/7, 80/20 monitor, historic slot linking · Python/FastAPI + React |
-| [glukoz-pusulasi](https://github.com/alierguney1/glukoz-pusulasi) | Glukoz Pusulası · Canlı — Dexcom ONE+ / Gluroo live stream, ML forecasts, 288-day twin-day matching, 4D context autopilot and a full glucose/health archive |
-| [clearance](https://github.com/alierguney1/clearance) | Multi-agent review board for airline schedule changes: agents propose, deterministic rules gate, a human clears · MIT |
-| [blok-sure-oneri](https://github.com/alierguney1/blok-sure-oneri) | Block-time recommendation engine — P50–P90 block times for the next-season schedule from historical actuals, with a 12-strategy backtesting lab and quantile GBM fallback |
-| [baglanti-analizi](https://github.com/alierguney1/baglanti-analizi) | Istanbul hub connection analysis — how schedule changes affect transfer connections (MCT, ground time, runway capacity), with optional on-prem LLM Q&A |
-| [osmanli-soykutugu-skill](https://github.com/alierguney1/osmanli-soykutugu-skill) | Agent Skill for evidence-first Ottoman genealogy research from BOA/BCA archives — coordinate-clipped proofreading and calibrated decision-model verification · MIT |
+| [osmanli-soykutugu-skill](https://github.com/alierguney1/osmanli-soykutugu-skill) | Agent Skill for evidence-first Ottoman genealogy research from BOA/BCA archives — coordinate-clipped proofreading and calibrated decision-model verification · Python · MIT |
+| [video-uretim-claude](https://github.com/alierguney1/video-uretim-claude) | Code-only animation pipeline: every pixel is drawn with `draw(t)`, no image models or stock visuals — Shorts / Reels · HTML/JS |
 | [fiorino-obd](https://github.com/alierguney1/fiorino-obd) | Local OBD-II logger for Fiat Fiorino 1.3 Multijet on macOS — ELM327, Python |
-| [galata-1682](https://github.com/alierguney1/galata-1682) | Galata 1682 · İki İsim — an interactive historical narrative set in 17th-century Galata, built in Godot · GDScript |
+| [solar-power-forecast](https://github.com/alierguney1/solar-power-forecast) | Short-term solar power generation forecasting with LSTM networks · Jupyter Notebook |
 
 ---
 
