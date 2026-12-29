@@ -34,7 +34,7 @@ I'm an Industrial Engineering graduate of Istanbul Technical University, based i
 | --- | --- |
 | [osmanli-soykutugu-skill](https://github.com/alierguney1/osmanli-soykutugu-skill) | AI agent skill for Ottoman genealogy research in archive records |
 | [video-uretim-claude](https://github.com/alierguney1/video-uretim-claude) | Short animated videos drawn entirely with code |
-| OBD Logger | Records and charts car engine data on a Mac over OBD-II |
+| [obd-logger](https://github.com/alierguney1/obd-logger) | Records and charts car engine data on a Mac over OBD-II |
 | [solar-power-forecast](https://github.com/alierguney1/solar-power-forecast) | Solar power prediction with LSTM networks |
 
 ## Tools
