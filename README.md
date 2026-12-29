@@ -14,7 +14,7 @@
 
 ## Merhaba 👋
 
-I'm a **Planning Analyst / Analytics Engineer at Turkish Airlines** and an Industrial Engineering graduate of **Istanbul Technical University**. I build end-to-end decision-support products in Python — airline slot coordination, schedule planning, demand forecasting and operational analytics — and contribute to open source where data meets climate, energy and computer vision.
+I'm an Industrial Engineering graduate of **Istanbul Technical University**. I build end-to-end decision-support products in Python — airline slot coordination, schedule planning, demand forecasting and operational analytics — and contribute to open source where data meets climate, energy and computer vision.
 
 ---
 
