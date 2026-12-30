@@ -24,7 +24,7 @@ I'm an Industrial Engineering graduate of Istanbul Technical University, based i
 | [cats](https://github.com/GreenScheduler/cats) | Carbon-aware job scheduling | 4 | Command-line options and output |
 | [community-platform](https://github.com/ONEARMY/community-platform) | Community platform | 4 | UI components |
 | [sahi](https://github.com/obss/sahi) | Object detection | 3 | Bug fixes |
-| [deepface](https://github.com/serengil/deepface) | Face recognition | 1 | Image loading errors |
+| [deepface](https://github.com/serengil/deepface) | Face recognition | 2 | Image loading errors, face extraction |
 | [electricitymaps](https://github.com/electricitymaps/electricitymaps-contrib) | Electricity data | 1 | Map zones |
 | [ost](https://github.com/ecosyste-ms/ost) | Open source data | 1 | Data collection |
 
@@ -33,7 +33,7 @@ I'm an Industrial Engineering graduate of Istanbul Technical University, based i
 | Project | What it is |
 | --- | --- |
 | [osmanli-soykutugu-skill](https://github.com/alierguney1/osmanli-soykutugu-skill) | AI agent skill for Ottoman genealogy research in archive records |
-| [video-uretim-claude](https://github.com/alierguney1/video-uretim-claude) | Short animated videos drawn entirely with code |
+| video-uretim-claude (private) | Short animated videos drawn entirely with code |
 | [obd-logger](https://github.com/alierguney1/obd-logger) | Records and charts car engine data on a Mac over OBD-II |
 | [solar-power-forecast](https://github.com/alierguney1/solar-power-forecast) | Solar power prediction with LSTM networks |
 
